@@ -1,0 +1,16 @@
+{
+  "name": "Godot Design Map",
+  "short_name": "Design Map",
+  "description": "Touch-first offline architecture planner: sketch a Godot game's node architecture as a graph.",
+  "id": "godot-design-map",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e1116",
+  "theme_color": "#0e1116",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
