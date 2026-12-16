@@ -1,6 +1,7 @@
 /* Godot Design Map — offline service worker (cache-first, relative paths for subpath hosting) */
 const CACHE = 'gdm-v1';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg',
+                './icon-144.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
